@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": [
+          "5L52D7FXVS.isak.come-true"
+        ],
+        "paths": [
+          "/post/*",
+          "/"
+        ]
+      }
+    ]
+  }
+}
