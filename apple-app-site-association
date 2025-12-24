@@ -7,9 +7,10 @@
           "5L52D7FXVS.isak.come-true"
         ],
         "paths": [
-          "/post/*"
+          "/post/*",
+          "/profile/*"
         ]
       }
-    ]
+    ]  
   }
 }
